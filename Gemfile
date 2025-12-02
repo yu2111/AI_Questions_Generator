@@ -65,3 +65,9 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "bootstrap", "~> 5.3.2"
+gem "jquery-rails"       # For Bootstrap JS if needed
+gem "ruby-openai"
+gem "dotenv-rails", groups: [:development, :test]
+gem "sass-rails", ">= 6"

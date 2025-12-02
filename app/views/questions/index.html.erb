@@ -1,0 +1,15 @@
+<h1>AI Discussion Questions Generator</h1>
+<%= form_with url: "/generate", method: :post do |f| %>
+  <%= f.label :topic, "Enter a topic:" %><br>
+  <%= f.text_field :topic %><br>
+  <br>
+  <%= f.submit "Generate Questions" %>
+<% end %>
+<% if @questions %>
+  <h2>Generated Questions:</h2>
+  <ul>
+    <% @questions.each do |q| %>
+      <li><%= q %></li>
+    <% end %>
+  </ul>
+<% end %>
